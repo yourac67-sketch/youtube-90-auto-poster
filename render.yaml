@@ -1,0 +1,27 @@
+services:
+  - type: cron
+    name: youtube-90-subscriber-check
+    runtime: node
+    plan: starter
+    schedule: "*/5 * * * *"
+    buildCommand: npm install
+    startCommand: npm run check
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: TARGET_SUBSCRIBERS
+        value: "90"
+      - key: VIDEO_TITLE
+        value: "登録者90人記念！"
+      - key: VIDEO_DESCRIPTION
+        value: "チャンネル登録者90人達成記念動画！"
+      - key: YOUTUBE_CHANNEL_URL
+        sync: false
+      - key: MAKE_WEBHOOK_URL
+        sync: false
+      - key: VIDEO_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
