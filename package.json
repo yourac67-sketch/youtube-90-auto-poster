@@ -1,0 +1,12 @@
+{
+  "name": "youtube-90-auto-poster",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node src/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
